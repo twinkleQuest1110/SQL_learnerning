@@ -1,2 +1,2 @@
 # SQL_learnerning
-just make weppage for sql searner
+just make webpage for sql searner
